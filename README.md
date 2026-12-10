@@ -27,9 +27,10 @@ Here are a few projects from my GitHub:
 - **Frameworks and tools:** Django, Git, GitHub
 - **Topics:** Web development, databases/ORM, machine learning fundamentals, client-server networking
 
-## Find me on GitHub
+## Connect with me
 
 - GitHub: [@sakthibalaji82-create](https://github.com/sakthibalaji82-create)
+- LinkedIn: [Magesh S](https://www.linkedin.com/in/magesh-s-984146404)
 
 ---
 
